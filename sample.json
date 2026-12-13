@@ -1,0 +1,23 @@
+[
+  {
+    "account": "lab-admin",
+    "enabled": true,
+    "privileged": true,
+    "mfa": false,
+    "idle_days": 3
+  },
+  {
+    "account": "lab-owner",
+    "enabled": true,
+    "privileged": true,
+    "mfa": true,
+    "idle_days": 2
+  },
+  {
+    "account": "lab-guest",
+    "enabled": true,
+    "privileged": true,
+    "mfa": true,
+    "idle_days": null
+  }
+]
